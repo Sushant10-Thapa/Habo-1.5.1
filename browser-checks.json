@@ -1,0 +1,544 @@
+{
+  "status": "PASS",
+  "layoutChecks": 88,
+  "interactions": [
+    "name/target/day validation",
+    "create",
+    "search",
+    "edit",
+    "delete confirmation cancel",
+    "archive",
+    "colour chooser",
+    "dialog Escape"
+  ],
+  "checks": [
+    {
+      "viewport": "320x568",
+      "dark": false,
+      "state": "screen=welcome",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": false,
+      "state": "screen=today",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": false,
+      "state": "screen=habits",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": false,
+      "state": "screen=create",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": false,
+      "state": "screen=create&type=COUNT",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": false,
+      "state": "screen=create&type=TIMER",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": false,
+      "state": "screen=create&step=2&custom=1&reminder=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": false,
+      "state": "screen=create&modal=appearance",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": false,
+      "state": "screen=create&error=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": false,
+      "state": "screen=habits&empty=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": false,
+      "state": "screen=habits&modal=options",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": true,
+      "state": "screen=welcome",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": true,
+      "state": "screen=today",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": true,
+      "state": "screen=habits",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": true,
+      "state": "screen=create",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": true,
+      "state": "screen=create&type=COUNT",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": true,
+      "state": "screen=create&type=TIMER",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": true,
+      "state": "screen=create&step=2&custom=1&reminder=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": true,
+      "state": "screen=create&modal=appearance",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": true,
+      "state": "screen=create&error=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": true,
+      "state": "screen=habits&empty=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "320x568",
+      "dark": true,
+      "state": "screen=habits&modal=options",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": false,
+      "state": "screen=welcome",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": false,
+      "state": "screen=today",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": false,
+      "state": "screen=habits",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": false,
+      "state": "screen=create",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": false,
+      "state": "screen=create&type=COUNT",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": false,
+      "state": "screen=create&type=TIMER",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": false,
+      "state": "screen=create&step=2&custom=1&reminder=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": false,
+      "state": "screen=create&modal=appearance",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": false,
+      "state": "screen=create&error=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": false,
+      "state": "screen=habits&empty=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": false,
+      "state": "screen=habits&modal=options",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": true,
+      "state": "screen=welcome",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": true,
+      "state": "screen=today",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": true,
+      "state": "screen=habits",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": true,
+      "state": "screen=create",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": true,
+      "state": "screen=create&type=COUNT",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": true,
+      "state": "screen=create&type=TIMER",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": true,
+      "state": "screen=create&step=2&custom=1&reminder=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": true,
+      "state": "screen=create&modal=appearance",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": true,
+      "state": "screen=create&error=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": true,
+      "state": "screen=habits&empty=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "dark": true,
+      "state": "screen=habits&modal=options",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": false,
+      "state": "screen=welcome",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": false,
+      "state": "screen=today",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": false,
+      "state": "screen=habits",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": false,
+      "state": "screen=create",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": false,
+      "state": "screen=create&type=COUNT",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": false,
+      "state": "screen=create&type=TIMER",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": false,
+      "state": "screen=create&step=2&custom=1&reminder=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": false,
+      "state": "screen=create&modal=appearance",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": false,
+      "state": "screen=create&error=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": false,
+      "state": "screen=habits&empty=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": false,
+      "state": "screen=habits&modal=options",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": true,
+      "state": "screen=welcome",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": true,
+      "state": "screen=today",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": true,
+      "state": "screen=habits",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": true,
+      "state": "screen=create",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": true,
+      "state": "screen=create&type=COUNT",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": true,
+      "state": "screen=create&type=TIMER",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": true,
+      "state": "screen=create&step=2&custom=1&reminder=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": true,
+      "state": "screen=create&modal=appearance",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": true,
+      "state": "screen=create&error=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": true,
+      "state": "screen=habits&empty=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "dark": true,
+      "state": "screen=habits&modal=options",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": false,
+      "state": "screen=welcome",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": false,
+      "state": "screen=today",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": false,
+      "state": "screen=habits",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": false,
+      "state": "screen=create",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": false,
+      "state": "screen=create&type=COUNT",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": false,
+      "state": "screen=create&type=TIMER",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": false,
+      "state": "screen=create&step=2&custom=1&reminder=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": false,
+      "state": "screen=create&modal=appearance",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": false,
+      "state": "screen=create&error=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": false,
+      "state": "screen=habits&empty=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": false,
+      "state": "screen=habits&modal=options",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": true,
+      "state": "screen=welcome",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": true,
+      "state": "screen=today",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": true,
+      "state": "screen=habits",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": true,
+      "state": "screen=create",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": true,
+      "state": "screen=create&type=COUNT",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": true,
+      "state": "screen=create&type=TIMER",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": true,
+      "state": "screen=create&step=2&custom=1&reminder=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": true,
+      "state": "screen=create&modal=appearance",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": true,
+      "state": "screen=create&error=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": true,
+      "state": "screen=habits&empty=1",
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x900",
+      "dark": true,
+      "state": "screen=habits&modal=options",
+      "status": "pass"
+    }
+  ]
+}

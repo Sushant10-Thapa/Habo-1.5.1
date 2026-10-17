@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.hostel.habo_minimalhabittracker.WeekStartTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-10-16T15:39:31" hostname="17ac858c-edc" time="0.006">
+  <properties/>
+  <testcase name="sunday-first week starts on sunday" classname="com.hostel.habo_minimalhabittracker.WeekStartTest" time="0.002"/>
+  <testcase name="monday-first week starts on monday" classname="com.hostel.habo_minimalhabittracker.WeekStartTest" time="0.0"/>
+  <testcase name="sunday itself is week start in sunday-first mode and week end in monday-first" classname="com.hostel.habo_minimalhabittracker.WeekStartTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

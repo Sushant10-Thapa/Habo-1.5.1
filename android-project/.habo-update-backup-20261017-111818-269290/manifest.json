@@ -1,0 +1,42 @@
+[
+  {
+    "path": "app/build.gradle.kts",
+    "before": "fac092085ffc7095f5cb71cdbf1c85cfb6cf70e555d5046b28786f9707282b54",
+    "after": "99bf1082fadd7f3726ca9f65995460e2decc4125a13edd0170ff82d144429cf6"
+  },
+  {
+    "path": "app/src/main/java/com/hostel/habo_minimalhabittracker/viewmodel/TodayViewModel.kt",
+    "before": "391f553c9b709c8a7ae78816fb18506f7dd6dd41ec722045ad311337f95849c2",
+    "after": "7303ec7fd4c19bd4f2aadb65ab13c212bf78fe5c6c0faa0c8a700dcd5c472887"
+  },
+  {
+    "path": "app/src/main/java/com/hostel/habo_minimalhabittracker/widget/HabitTrackerWidget.kt",
+    "before": "d0e403178c0fe41879470969aa957d2a8b6c5208234e97849530665818223cc6",
+    "after": "0a4f336f279bda3f01f9cc6f7f9e415cf11f4afe20536aec846e2abfb3f39005"
+  },
+  {
+    "path": "app/src/main/java/com/hostel/habo_minimalhabittracker/ui/screens/TodayScreen.kt",
+    "before": "56e8d51b7750b545eaf9907b7755ae65a59d9e6f5e519a4e01e54e124799a938",
+    "after": "ad5c425fe9f90394e74b006a1bd1a9065e5235b78c9243224ac3e6e7db66d6b5"
+  },
+  {
+    "path": "app/src/main/java/com/hostel/habo_minimalhabittracker/ui/screens/HabitsListScreen.kt",
+    "before": "23c1f7316073d6b2d3a018ca07063b53fe8e69ef457146297ef9f6cac96026b3",
+    "after": "c2881be4f13acc41a51113984740eb415a17f498d19b3f6c167b1127714dc0d6"
+  },
+  {
+    "path": "app/src/main/java/com/hostel/habo_minimalhabittracker/data/repository/HabitRepository.kt",
+    "before": "f03a5a8e7915f76021b8692aff9ca5079d537ce5b36c83816e7b4306f2521946",
+    "after": "350aba3e2c8a8f3cab0a09f9a2909b2a49650ddab395c72e19dc9c6a702f496b"
+  },
+  {
+    "path": "app/src/main/java/com/hostel/habo_minimalhabittracker/domain/CheckInEditPolicy.kt",
+    "before": null,
+    "after": "8178cc550d61d6d082f26306a17b6e065606eae85156b29846101e6a166d5e60"
+  },
+  {
+    "path": "app/src/test/java/com/hostel/habo_minimalhabittracker/data/repository/CheckInLockTest.kt",
+    "before": null,
+    "after": "1effaddf912f020b913058351f19da17d5ec1a9e8bd3419bcbc8ae760de28ea4"
+  }
+]

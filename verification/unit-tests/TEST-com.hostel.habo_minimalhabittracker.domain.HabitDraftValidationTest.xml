@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.hostel.habo_minimalhabittracker.domain.HabitDraftValidationTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-10-16T15:39:31" hostname="17ac858c-edc" time="0.009">
+  <properties/>
+  <testcase name="rejectsBlankName" classname="com.hostel.habo_minimalhabittracker.domain.HabitDraftValidationTest" time="0.002"/>
+  <testcase name="acceptsSimpleHabit" classname="com.hostel.habo_minimalhabittracker.domain.HabitDraftValidationTest" time="0.0"/>
+  <testcase name="rejectsMissingUnit" classname="com.hostel.habo_minimalhabittracker.domain.HabitDraftValidationTest" time="0.001"/>
+  <testcase name="acceptsTimerBounds" classname="com.hostel.habo_minimalhabittracker.domain.HabitDraftValidationTest" time="0.0"/>
+  <testcase name="allowsDailyWithoutSelectedDays" classname="com.hostel.habo_minimalhabittracker.domain.HabitDraftValidationTest" time="0.001"/>
+  <testcase name="rejectsBadMinutes" classname="com.hostel.habo_minimalhabittracker.domain.HabitDraftValidationTest" time="0.0"/>
+  <testcase name="rejectsLongName" classname="com.hostel.habo_minimalhabittracker.domain.HabitDraftValidationTest" time="0.0"/>
+  <testcase name="rejectsCustomWithoutValidDays" classname="com.hostel.habo_minimalhabittracker.domain.HabitDraftValidationTest" time="0.0"/>
+  <testcase name="rejectsBadCounts" classname="com.hostel.habo_minimalhabittracker.domain.HabitDraftValidationTest" time="0.001"/>
+  <testcase name="acceptsCountBounds" classname="com.hostel.habo_minimalhabittracker.domain.HabitDraftValidationTest" time="0.0"/>
+  <testcase name="acceptsCustomDays" classname="com.hostel.habo_minimalhabittracker.domain.HabitDraftValidationTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.hostel.habo_minimalhabittracker.domain.AccentPaletteTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-10-16T15:39:31" hostname="17ac858c-edc" time="0.015">
+  <properties/>
+  <testcase name="hero gradient stays dark enough for white text" classname="com.hostel.habo_minimalhabittracker.domain.AccentPaletteTest" time="0.002"/>
+  <testcase name="light theme primary meets AA contrast on white for every accent" classname="com.hostel.habo_minimalhabittracker.domain.AccentPaletteTest" time="0.005"/>
+  <testcase name="dark theme primary meets AA contrast on its onPrimary" classname="com.hostel.habo_minimalhabittracker.domain.AccentPaletteTest" time="0.002"/>
+  <testcase name="tone preserves hue" classname="com.hostel.habo_minimalhabittracker.domain.AccentPaletteTest" time="0.001"/>
+  <testcase name="different accents produce different primaries" classname="com.hostel.habo_minimalhabittracker.domain.AccentPaletteTest" time="0.0"/>
+  <testcase name="palette derivation is deterministic" classname="com.hostel.habo_minimalhabittracker.domain.AccentPaletteTest" time="0.001"/>
+  <testcase name="light theme onPrimaryContainer meets AAA contrast on its container" classname="com.hostel.habo_minimalhabittracker.domain.AccentPaletteTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.hostel.habo_minimalhabittracker.domain.HabitReminderPlanTest" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-10-16T15:39:31" hostname="17ac858c-edc" time="0.023">
+  <properties/>
+  <testcase name="futureTimeStaysToday" classname="com.hostel.habo_minimalhabittracker.domain.HabitReminderPlanTest" time="0.013"/>
+  <testcase name="weekendUsesSaturday" classname="com.hostel.habo_minimalhabittracker.domain.HabitReminderPlanTest" time="0.001"/>
+  <testcase name="exactTimeMovesForward" classname="com.hostel.habo_minimalhabittracker.domain.HabitReminderPlanTest" time="0.0"/>
+  <testcase name="customUsesNextScheduledDay" classname="com.hostel.habo_minimalhabittracker.domain.HabitReminderPlanTest" time="0.001"/>
+  <testcase name="ignoresArchivedAndBlank" classname="com.hostel.habo_minimalhabittracker.domain.HabitReminderPlanTest" time="0.0"/>
+  <testcase name="passedDailyMovesToTomorrow" classname="com.hostel.habo_minimalhabittracker.domain.HabitReminderPlanTest" time="0.001"/>
+  <testcase name="ignoresInvalidTime" classname="com.hostel.habo_minimalhabittracker.domain.HabitReminderPlanTest" time="0.001"/>
+  <testcase name="weeklyCanAdvanceSevenDays" classname="com.hostel.habo_minimalhabittracker.domain.HabitReminderPlanTest" time="0.001"/>
+  <testcase name="weekdaysSkipWeekend" classname="com.hostel.habo_minimalhabittracker.domain.HabitReminderPlanTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

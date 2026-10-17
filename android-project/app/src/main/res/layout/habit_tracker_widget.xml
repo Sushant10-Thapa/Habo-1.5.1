@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="?android:attr/windowBackground"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/widget_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Today's Habits"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="?android:textColorPrimary"
+        android:layout_marginBottom="4dp" />
+
+    <TextView
+        android:id="@+id/widget_progress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0/0 completed"
+        android:textSize="12sp"
+        android:textColor="?android:textColorSecondary"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:id="@+id/widget_habits"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="--"
+        android:textSize="14sp"
+        android:textColor="?android:textColorPrimary"
+        android:layout_marginBottom="12dp" />
+
+    <Button
+        android:id="@+id/widget_quick_complete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Complete Habit"
+        android:textSize="14sp"
+        android:backgroundTint="?android:colorAccent"
+        android:textColor="?android:textColorPrimary"
+        android:layout_marginTop="4dp" />
+
+</LinearLayout>

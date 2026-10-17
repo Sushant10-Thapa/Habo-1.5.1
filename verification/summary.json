@@ -1,0 +1,60 @@
+{
+  "build": "PASS debug and minified unsigned release",
+  "tests": {
+    "tests": 52,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "testSuites": 11,
+  "lint": {
+    "Warning": 79
+  },
+  "compileSdk": 36,
+  "targetSdk": 36,
+  "releasePermissions": [
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.VIBRATE",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.WAKE_LOCK",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "com.hostel.habo_minimalhabittracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "debugApplicationId": "com.hostel.habo_minimalhabittracker.preview",
+  "zipAlignment": "PASS 16 KB",
+  "nativeElfAlignment": [
+    {
+      "library": "lib/arm64-v8a/libandroidx.graphics.path.so",
+      "loadSegments": [
+        "LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x001c40 0x001c40 R E 0x4000",
+        "LOAD           0x001c40 0x0000000000005c40 0x0000000000005c40 0x000390 0x000390 RW  0x4000",
+        "LOAD           0x001fd0 0x0000000000009fd0 0x0000000000009fd0 0x000000 0x000010 RW  0x4000"
+      ]
+    },
+    {
+      "library": "lib/arm64-v8a/libdatastore_shared_counter.so",
+      "loadSegments": [
+        "LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x0011c0 0x0011c0 R E 0x4000",
+        "LOAD           0x0011c0 0x00000000000051c0 0x00000000000051c0 0x000268 0x000268 RW  0x4000",
+        "LOAD           0x001428 0x0000000000009428 0x0000000000009428 0x000000 0x000001 RW  0x4000"
+      ]
+    },
+    {
+      "library": "lib/x86_64/libandroidx.graphics.path.so",
+      "loadSegments": [
+        "LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x001ec0 0x001ec0 R E 0x4000",
+        "LOAD           0x001ec0 0x0000000000005ec0 0x0000000000005ec0 0x0003a8 0x0003a8 RW  0x4000",
+        "LOAD           0x002268 0x000000000000a268 0x000000000000a268 0x000000 0x000010 RW  0x4000"
+      ]
+    },
+    {
+      "library": "lib/x86_64/libdatastore_shared_counter.so",
+      "loadSegments": [
+        "LOAD           0x000000 0x0000000000000000 0x0000000000000000 0x000f20 0x000f20 R E 0x4000",
+        "LOAD           0x000f20 0x0000000000004f20 0x0000000000004f20 0x000228 0x000228 RW  0x4000"
+      ]
+    }
+  ],
+  "nativeDeviceTesting": "NOT PERFORMED \u2014 no device/emulator available",
+  "browserPreviewChecks": 88
+}

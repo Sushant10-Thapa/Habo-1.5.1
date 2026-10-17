@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.hostel.habo_minimalhabittracker.domain.StreakCalculatorTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-10-16T15:39:31" hostname="17ac858c-edc" time="0.007">
+  <properties/>
+  <testcase name="skipped days neither extend nor break" classname="com.hostel.habo_minimalhabittracker.domain.StreakCalculatorTest" time="0.004"/>
+  <testcase name="running out of freezes breaks the streak" classname="com.hostel.habo_minimalhabittracker.domain.StreakCalculatorTest" time="0.0"/>
+  <testcase name="consecutive successes count up" classname="com.hostel.habo_minimalhabittracker.domain.StreakCalculatorTest" time="0.0"/>
+  <testcase name="unmarked days are bridged by freezes without extending the streak" classname="com.hostel.habo_minimalhabittracker.domain.StreakCalculatorTest" time="0.0"/>
+  <testcase name="explicit failure breaks the streak even with freezes" classname="com.hostel.habo_minimalhabittracker.domain.StreakCalculatorTest" time="0.0"/>
+  <testcase name="open today starts from yesterday" classname="com.hostel.habo_minimalhabittracker.domain.StreakCalculatorTest" time="0.001"/>
+  <testcase name="failing today zeroes the streak" classname="com.hostel.habo_minimalhabittracker.domain.StreakCalculatorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
